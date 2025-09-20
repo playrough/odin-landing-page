@@ -176,3 +176,15 @@ h1 {
 .button-action {
     border: 2px solid #e5e7eb;
 }
+
+/* footer */
+.footer {
+    background-color: #1f2937;
+    padding: 40px 0;
+}
+
+.footer p {
+    text-align: center;
+    color: #e5e7eb;
+    font-size: 18px;
+}
