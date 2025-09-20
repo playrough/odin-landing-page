@@ -74,7 +74,7 @@ h1 {
     margin-bottom: 12px;
 }
 
-.button-sign-up {
+.button {
     font-size: 18px;
     font-weight: 900;
     padding: 8px 25px;
@@ -145,4 +145,34 @@ h1 {
     font-size: 24px;
     margin: 0;
     padding: 0 40px;
+}
+
+/* action */
+.action {
+    padding: 120px 0;
+}
+
+.action .content {
+    padding: 50px 95px;
+    background-color: #3882f6;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.call-text {
+    color: #f9faf8;
+    font-size: 24px;
+    margin: 0;
+}
+
+.description-text {
+    color: #e5e7eb;
+    font-size: 18px;
+    margin: 0;
+}
+
+.button-action {
+    border: 2px solid #e5e7eb;
 }
