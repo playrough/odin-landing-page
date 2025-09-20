@@ -83,3 +83,40 @@ h1 {
     background-color: #3882f6;
     color: #f9faf8;
 }
+
+
+/* information */
+.information {
+    padding: 120px 0;
+}
+
+.header-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin: 0;
+    text-align: center;
+}
+
+.list-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding: 0 50px;
+}
+
+.box {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.box img {
+    border-radius: 10px;
+}
+
+.subtext {
+    text-align: center;
+    color: #666b73;
+    font-size: 20px;
+}
