@@ -3,13 +3,18 @@ body {
     font-family: 'Roboto', sans-serif;
 }
 
-.header {
-    background-color: #1f2937;
+h1 {
+    margin: 0;
 }
 
 .container {
     max-width: 1000px;
     margin: 0 auto;
+}
+
+.header {
+    background-color: #1f2937;
+    padding-top: 24px;
 }
 
 .header .content {
@@ -34,8 +39,6 @@ body {
 }
 
 .navigation li {
-    padding-top: 24px;
-    padding-bottom: 24px;
     padding-left: 24px;
 }
 
@@ -43,4 +46,40 @@ body {
     font-size: 18px;
     color: #e5e7eb;
     text-decoration: none;
+}
+
+/* hero */
+.hero {
+    padding: 120px 0;
+    background-color: #1f2937;
+}
+
+.hero .content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero .main-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero .secondary-text {
+    font-size: 18px;
+    color: #e5e7eb;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.button-sign-up {
+    font-size: 18px;
+    font-weight: 900;
+    padding: 8px 25px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-color: #3882f6;
+    color: #f9faf8;
 }
